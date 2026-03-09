@@ -1,0 +1,56 @@
+/**
+ * Do not edit directly, this file was auto-generated.
+ */
+
+:root {
+  --token-color-primary: #6366f1;
+  --token-color-primary-hover: #4f46e5;
+  --token-color-primary-foreground: #ffffff;
+  --token-color-background: #0f0f0f;
+  --token-color-surface: #1a1a1a;
+  --token-color-surface-elevated: #242424;
+  --token-color-border: #2e2e2e;
+  --token-color-text-primary: #f5f5f5;
+  --token-color-text-secondary: #a3a3a3;
+  --token-color-text-muted: #525252;
+  --token-spacing-1: 4px;
+  --token-spacing-2: 8px;
+  --token-spacing-3: 12px;
+  --token-spacing-4: 16px;
+  --token-spacing-5: 20px;
+  --token-spacing-6: 24px;
+  --token-spacing-8: 32px;
+  --token-spacing-10: 40px;
+  --token-spacing-12: 48px;
+  --token-spacing-16: 64px;
+  --token-spacing-20: 80px;
+  --token-spacing-24: 96px;
+  --token-typography-font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --token-typography-font-mono: "JetBrains Mono", ui-monospace, monospace;
+  --token-typography-font-display: "Cal Sans", "Inter", sans-serif;
+  --token-typography-size-xs: 0.75rem;
+  --token-typography-size-sm: 0.875rem;
+  --token-typography-size-base: 1rem;
+  --token-typography-size-lg: 1.125rem;
+  --token-typography-size-xl: 1.25rem;
+  --token-typography-size-2xl: 1.5rem;
+  --token-typography-size-3xl: 1.875rem;
+  --token-typography-size-4xl: 2.25rem;
+  --token-typography-size-5xl: 3rem;
+  --token-typography-weight-normal: 400;
+  --token-typography-weight-medium: 500;
+  --token-typography-weight-semibold: 600;
+  --token-typography-weight-bold: 700;
+  --token-radius-none: 0px;
+  --token-radius-sm: 4px;
+  --token-radius-md: 8px;
+  --token-radius-lg: 12px;
+  --token-radius-xl: 16px;
+  --token-radius-2xl: 24px;
+  --token-radius-full: 9999px;
+  --token-shadow-sm: 0 1px 2px 0 rgb(0 0 0 / 0.3);
+  --token-shadow-md: 0 4px 6px -1px rgb(0 0 0 / 0.4), 0 2px 4px -2px rgb(0 0 0 / 0.4);
+  --token-shadow-lg: 0 10px 15px -3px rgb(0 0 0 / 0.5), 0 4px 6px -4px rgb(0 0 0 / 0.5);
+  --token-shadow-xl: 0 20px 25px -5px rgb(0 0 0 / 0.5), 0 8px 10px -6px rgb(0 0 0 / 0.5);
+  --token-shadow-glow: 0 0 20px rgb(99 102 241 / 0.3);
+}

@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Read(*)",
+      "Write(src/**)",
+      "Bash(npm run *)",
+      "Bash(npx *)",
+      "Bash(bun *)"
+    ]
+  }
+}

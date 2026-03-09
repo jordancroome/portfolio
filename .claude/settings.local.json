@@ -1,0 +1,20 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__ClaudeTalkToFigma__join_channel",
+      "Bash(npx create-next-app@latest . --typescript --tailwind --app --eslint --src-dir --import-alias \"@/*\" --yes 2>&1)",
+      "Bash(mv /Users/jordancroome/Desktop/portfolio/.claude /tmp/claude_backup && npx create-next-app@latest /Users/jordancroome/Desktop/portfolio --typescript --tailwind --app --eslint --src-dir --import-alias \"@/*\" --yes 2>&1)",
+      "Bash(npm install @figma/code-connect style-dictionary clsx tailwind-merge class-variance-authority 2>&1)",
+      "Bash(npx shadcn@latest init --yes 2>&1)",
+      "Bash(echo \"0\" | npx shadcn@latest init 2>&1 || true)",
+      "Bash(npx shadcn@latest add button badge avatar card input label separator --yes 2>&1)",
+      "Bash(npx style-dictionary build --config config/style-dictionary.config.js 2>&1)",
+      "Bash(npm run type-check 2>&1)",
+      "Bash(npm run lint 2>&1)",
+      "Bash(npm run build 2>&1)",
+      "Bash(ls /Users/jordancroome/Desktop/portfolio/.gitignore 2>&1 && git -C /Users/jordancroome/Desktop/portfolio status 2>&1 | head -5)",
+      "Bash(git -C /Users/jordancroome/Desktop/portfolio status --short 2>&1 | head -30)",
+      "Bash(git add -A && git commit -m \"$\\(cat <<'EOF'\nfeat: scaffold freelance portfolio site\n\n- Next.js 16 App Router + TypeScript + Tailwind v4\n- shadcn/ui New York style \\(button, badge, avatar, card, input, label, separator\\)\n- Atomic component structure: atoms / molecules / organisms with stub files\n- Style Dictionary v5 token pipeline \\(tokens.json → tokens.css + tokens.ts\\)\n- Tailwind @theme block wired to CSS token variables\n- Storybook 10 with nextjs-vite, path aliases, working Button story\n- GitHub Actions: CI \\(type-check, lint, build\\) + token regeneration workflow\n- CLAUDE.md with session checklist, design rules, and file map\n- .claude/settings.json with MCP permissions\n\nCo-Authored-By: Claude Sonnet 4.6 <noreply@anthropic.com>\nEOF\n\\)\" 2>&1)"
+    ]
+  }
+}

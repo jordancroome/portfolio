@@ -1,0 +1,34 @@
+name: Regenerate Tokens
+
+on:
+  repository_dispatch:
+    types: [tokens-updated]
+
+jobs:
+  build-tokens:
+    name: Build & Commit Tokens
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Build tokens
+        run: npx style-dictionary build --config config/style-dictionary.config.js
+
+      - name: Commit regenerated tokens
+        uses: stefanzweifel/git-auto-commit-action@v5
+        with:
+          commit_message: "chore: regenerate design tokens [skip ci]"
+          file_pattern: "src/styles/tokens.css src/styles/tokens.ts"
+          commit_user_name: "github-actions[bot]"
+          commit_user_email: "github-actions[bot]@users.noreply.github.com"

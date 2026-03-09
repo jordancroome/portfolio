@@ -1,26 +1,90 @@
 @import "tailwindcss";
-
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
+@import "../styles/tokens.css";
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  /* Colors */
+  --color-primary: var(--token-color-primary);
+  --color-primary-hover: var(--token-color-primary-hover);
+  --color-primary-foreground: var(--token-color-primary-foreground);
+  --color-background: var(--token-color-background);
+  --color-surface: var(--token-color-surface);
+  --color-surface-elevated: var(--token-color-surface-elevated);
+  --color-border: var(--token-color-border);
+  --color-text-primary: var(--token-color-text-primary);
+  --color-text-secondary: var(--token-color-text-secondary);
+  --color-text-muted: var(--token-color-text-muted);
+
+  /* Spacing */
+  --spacing-1: var(--token-spacing-1);
+  --spacing-2: var(--token-spacing-2);
+  --spacing-3: var(--token-spacing-3);
+  --spacing-4: var(--token-spacing-4);
+  --spacing-5: var(--token-spacing-5);
+  --spacing-6: var(--token-spacing-6);
+  --spacing-8: var(--token-spacing-8);
+  --spacing-10: var(--token-spacing-10);
+  --spacing-12: var(--token-spacing-12);
+  --spacing-16: var(--token-spacing-16);
+  --spacing-20: var(--token-spacing-20);
+  --spacing-24: var(--token-spacing-24);
+
+  /* Typography */
+  --font-sans: var(--token-typography-font-sans);
+  --font-mono: var(--token-typography-font-mono);
+  --font-display: var(--token-typography-font-display);
+
+  --text-xs: var(--token-typography-size-xs);
+  --text-sm: var(--token-typography-size-sm);
+  --text-base: var(--token-typography-size-base);
+  --text-lg: var(--token-typography-size-lg);
+  --text-xl: var(--token-typography-size-xl);
+  --text-2xl: var(--token-typography-size-2xl);
+  --text-3xl: var(--token-typography-size-3xl);
+  --text-4xl: var(--token-typography-size-4xl);
+  --text-5xl: var(--token-typography-size-5xl);
+
+  /* Border Radius */
+  --radius-none: var(--token-radius-none);
+  --radius-sm: var(--token-radius-sm);
+  --radius-md: var(--token-radius-md);
+  --radius-lg: var(--token-radius-lg);
+  --radius-xl: var(--token-radius-xl);
+  --radius-2xl: var(--token-radius-2xl);
+  --radius-full: var(--token-radius-full);
+
+  /* Shadows */
+  --shadow-sm: var(--token-shadow-sm);
+  --shadow-md: var(--token-shadow-md);
+  --shadow-lg: var(--token-shadow-lg);
+  --shadow-xl: var(--token-shadow-xl);
+  --shadow-glow: var(--token-shadow-glow);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+/* shadcn/ui CSS variable overrides */
+:root {
+  --background: var(--token-color-background);
+  --foreground: var(--token-color-text-primary);
+  --card: var(--token-color-surface);
+  --card-foreground: var(--token-color-text-primary);
+  --popover: var(--token-color-surface-elevated);
+  --popover-foreground: var(--token-color-text-primary);
+  --primary: var(--token-color-primary);
+  --primary-foreground: var(--token-color-primary-foreground);
+  --secondary: var(--token-color-surface);
+  --secondary-foreground: var(--token-color-text-secondary);
+  --muted: var(--token-color-surface);
+  --muted-foreground: var(--token-color-text-muted);
+  --accent: var(--token-color-surface-elevated);
+  --accent-foreground: var(--token-color-text-primary);
+  --destructive: #ef4444;
+  --border: var(--token-color-border);
+  --input: var(--token-color-border);
+  --ring: var(--token-color-primary);
+  --radius: var(--token-radius-md);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--token-color-background);
+  color: var(--token-color-text-primary);
+  font-family: var(--token-typography-font-sans);
 }
